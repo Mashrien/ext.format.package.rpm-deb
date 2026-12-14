@@ -123,3 +123,7 @@ Format references: [Debian deb(5)](https://manpages.debian.org/unstable/dpkg-dev
 [RPM tag definitions](https://github.com/rpm-software-management/rpm/blob/master/include/rpm/rpmtag.h),
 [RPM format generations](https://rpm-software-management.github.io/rpm/manual/format_v6.html),
 [.NET TAR checksum version boundary](https://learn.microsoft.com/en-us/dotnet/core/compatibility/core-libraries/11/tar-checksum-validation).
+
+## Host compatibility and build numbering
+
+This revision targets MNXArchiver **3.1** and `mnx` **1.4** (host contract 3.1). `mnxi` does not load archive modules. Release 1.1.0 uses an automatically incremented fourth version component from `BuildNumber.txt`; the native descriptor reports that exact assembly version. A normal project build or publish reserves a new counter. Set `PluginBuildNumber` explicitly only when reproducing an already reserved release across platforms.

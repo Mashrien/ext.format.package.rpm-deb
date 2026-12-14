@@ -2,3 +2,6 @@ bin/
 obj/
 reference/
 __pycache__/
+
+BuildNumber.txt.lock
+BuildNumber.txt.*.pending

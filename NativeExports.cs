@@ -8,7 +8,7 @@ internal static unsafe class NativeExports {
     internal const PluginActions ReadActions = PluginActions.Extract | PluginActions.ReadEntry | PluginActions.StreamEntry;
     internal const PluginActions AllActions = ReadActions | PluginActions.Add | PluginActions.Replace | PluginActions.Delete | PluginActions.Create;
     private static readonly PluginFormat Format = new PluginFormat(
-        "package.rpm-deb", "RPM and Debian packages", "1.0.0", "3.0.0", "3.0.999",
+        "package.rpm-deb", "RPM and Debian packages", MnxPluginRelease.Version, "3.1.0", "3.1.999.65535",
         [".rpm", ".deb"],
         [new PluginFormatVersion("4.0", "EDABEEDB", AllActions),
          new PluginFormatVersion("2.0", "213C617263683E0A", AllActions)],
